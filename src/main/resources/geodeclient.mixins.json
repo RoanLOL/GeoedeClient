@@ -4,6 +4,11 @@
 	"package": "dev.geode.client.mixin",
 	"compatibilityLevel": "JAVA_8",
 	"mixins": [],
-	"client": [],
+	"client": [
+		"BlockEntityRenderDispatcherMixin",
+		"EntityRenderDispatcherMixin",
+		"MinecraftMixin",
+		"ParticleManagerMixin"
+	],
 	"injectors": { "defaultRequire": 1 }
 }
