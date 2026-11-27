@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "geodeclient",
+	"version": "${version}",
+	"name": "Geode Client",
+	"description": "Performance-first 1.8.9 PvP client.",
+	"authors": ["Roan"],
+	"license": "GPL-3.0-only",
+	"icon": "assets/geodeclient/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client-init": ["dev.geode.client.GeodeClient"]
+	},
+	"mixins": ["geodeclient.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "1.8.9",
+		"osl-entrypoints": ">=0.4.0"
+	}
+}
